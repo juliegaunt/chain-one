@@ -21,8 +21,8 @@ android {
         minSdk = 26
         targetSdk = 37
         // Raise versionCode by one for every release; versionName is what people see.
-        versionCode = 3
-        versionName = "1.2.0"
+        versionCode = 4
+        versionName = "1.2.1"
     }
 
     signingConfigs {
@@ -58,6 +58,13 @@ android {
 
     buildFeatures {
         compose = true
+    }
+
+    // Leave out the dependency list AGP otherwise adds to the signing block, encrypted so that
+    // only Google Play can read it. F-Droid rejects APKs that carry it.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
 
     testOptions {

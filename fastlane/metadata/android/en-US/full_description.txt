@@ -1,0 +1,15 @@
+Chain One keeps your crochet patterns on your phone and counts your rows while you work.
+
+Save patterns from web pages (paste a link, or share from your browser) and from PDFs. Chain One fills in the title, designer, hook size, yarn, materials and instructions it can find, and you can change anything by hand. It also keeps a tidy copy of the web page with its photos, so the pattern stays with you even if the website changes or disappears.
+
+Features:
+
+* Library in a grid or list, with cover photos, favorites, tags and a status for each pattern (Want to make, In progress, Finished)
+* Search, filters, and categories such as Hats, Bags and Blankets, sorted from each pattern's title
+* Several named counters per pattern, with repeat counters, undo, large buttons and counting with the volume buttons
+* The instructions highlight the row you are on
+* PDF viewer with a movable row marker, like the magnetic strip on a paper pattern holder
+* Saved web pages hide the site's own "buy" and "pin it" graphics
+* Back up and restore your whole library as one zip file
+
+Private by design: no ads, no accounts, no analytics and no cloud. The internet is used only when you import a pattern from a web page.

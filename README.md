@@ -24,7 +24,7 @@ A personal crochet pattern library for Android, with a built-in row counter.
 
 ### What you need
 
-- [Android Studio](https://developer.android.com/studio), current stable version. It includes the Android SDK and a Java runtime (JDK 21).
+- [Android Studio](https://developer.android.com/studio), current stable version. It includes the Android SDK and a Java runtime (JDK 25).
 - An Android phone running Android 8.0 or newer, or the emulator that comes with Android Studio.
 
 ### In Android Studio
@@ -49,7 +49,7 @@ Then run:
 ./gradlew installDebug         # install on a connected phone
 ```
 
-Gradle needs JDK 17 or newer. The JDK bundled with Android Studio works:
+Gradle runs on JDK 25 (set in `gradle/gradle-daemon-jvm.properties`; Gradle downloads one if none is installed). The JDK bundled with Android Studio works:
 
 ```bash
 export JAVA_HOME=/path/to/android-studio/jbr
@@ -69,6 +69,10 @@ keyPassword=…
 Then run `./gradlew assembleRelease`; the signed APK is `app/build/outputs/apk/release/app-release.apk`. Without `keystore.properties` the release build is unsigned. Raise `versionCode` (and set `versionName`) in `app/build.gradle.kts` for every release.
 
 Debug builds install as a separate app, **Chain One (debug)**, so testing never touches the real one.
+
+### Store listing
+
+The app's description, icon, screenshots and release notes for app stores such as F-Droid are in `fastlane/metadata/android/en-US/`. For each release, add `changelogs/<versionCode>.txt` (500 characters at most) saying what changed.
 
 ## Running on your phone
 
